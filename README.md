@@ -80,7 +80,6 @@ Migrando a mejores tecnologias para brindar una mejor experiencia al usuario, pa
     <img src="https://img.shields.io/badge/Ver_aplicación-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Ver aplicación" />
   </a>
 </p>
----
 
 ## 📊 Estadísticas de GitHub
 
