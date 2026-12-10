@@ -1,4 +1,3 @@
-# ¡Hola! Soy JDVB 👋
 
 <h1>¡Hola! Soy Juan David Vieda 👋</h1>
 
