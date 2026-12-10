@@ -36,7 +36,7 @@ I'm passionate about learning how technology works, exploring new tools, and tra
 <p align="left">
     <img src="https://skillicons.dev/icons?i=cpp" height="50" alt="C++" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=python" height="50" alt="Python" /> &nbsp;&nbsp;
-    <img src="https://skillicons.dev/icons?i=js" height="50" alt="JavaScript" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=java" height="50" alt="Java" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=html" height="50" alt="Html" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=lua" height="50" alt=Lua" /> &nbsp;&nbsp;
 </p>
