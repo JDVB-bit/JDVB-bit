@@ -1,12 +1,12 @@
 # ¡Hola! Soy JDVB 👋
 
-<h1 align="center">¡Hola! Soy Juan David Vieda 👋</h1>
+<h1>¡Hola! Soy Juan David Vieda 👋</h1>
 
-<p align="center">
+<p>
   <em>Construyendo, aprendiendo y convirtiendo ideas en proyectos reales.</em>
 </p>
 
-<p align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=JDVB-bit&label=Visitas&color=0e75b6&style=flat" alt="Contador de visitas" />
   <a href="https://github.com/JDVB-bit?tab=followers">
     <img src="https://img.shields.io/github/followers/JDVB-bit?label=Seguidores&style=flat&logo=github" alt="Seguidores" />
@@ -17,15 +17,15 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy un desarrollador en formación de Colombia 🇨🇴, interesado en la programación, el desarrollo de software y la creación de experiencias interactivas.
+Soy un desarrollador en formación de Bogota, Colombia 🇨🇴, interesado en la programación, el desarrollo de software y la creación de experiencias interactivas. Actualmente estudio en el ETITC pero en un futuro aspiro entrar a la UNAL y cumplir mi sueño de estudiar ingenieria de software, ingeniera de sistemas, y ciencias de la computacion
 
 Me gusta aprender nuevas tecnologías, experimentar con herramientas y transformar ideas en soluciones funcionales.
 
-- 🔭 Actualmente trabajando en **ITC Deportes y Bike Strikers**.
+- 🔭 Actualmente trabajando en **ITC Deportes**.
 - 🌱 Aprendiendo sobre desarrollo frontend, backend, bases de datos y arquitectura de software.
 - 🤝 Me interesa colaborar en proyectos de desarrollo de software y videojuegos.
 - 💬 Me interesan Python, desarrollo web, Roblox y tecnología.
-- 📍 Colombia 🇨🇴
+- 📍 Bogota, Colombia 🇨🇴
 - ⚡ Dato curioso: me gusta combinar programación, creatividad y deporte en mis proyectos.
 
 ---
@@ -64,6 +64,8 @@ Me gusta aprender nuevas tecnologías, experimentar con herramientas y transform
 
 Plataforma web para gestionar y consultar los torneos deportivos de la comunidad educativa.
 
+Migrando a mejores tecnologias para brindar una mejor experiencia al usuario, para aumentar la calidad y eficiencia de mi proyecto
+
 **Características principales:**
 - Gestión de competiciones, fases y equipos.
 - Inscripciones y sorteos de grupos.
@@ -79,34 +81,9 @@ Plataforma web para gestionar y consultar los torneos deportivos de la comunidad
     <img src="https://img.shields.io/badge/Ver_aplicación-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Ver aplicación" />
   </a>
 </p>
-
-### 🚴 Bike Strikers
-
-Videojuego de fútbol con bicicletas para Roblox, inspirado en la experiencia de Rocket League.
-
-**Objetivos del proyecto:**
-- Física de bicicletas y balón.
-- Cámara dinámica.
-- Estadios y arenas.
-- Personalización de bicicletas.
-- Experiencia multijugador.
-
-**Tecnologías:** Roblox Studio y Luau.
-
-<p>
-  <a href="https://github.com/Snt8/bike_strikers">
-    <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorio" />
-  </a>
-</p>
-
 ---
 
 ## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JDVB-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JDVB-bit&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JDVB-bit&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
@@ -130,14 +107,14 @@ Videojuego de fútbol con bicicletas para Roblox, inspirado en la experiencia de
   <a href="https://github.com/JDVB-bit">
     <img src="https://img.shields.io/badge/GitHub-JDVB--bit-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="mailto:juandavidvieda2020@gmail.com">
+    <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
+  </a>
 </p>
 
+Correo: juandavidvieda2020@gmail.com
 ---
 
 <p align="center">
   ⭐ Si alguno de mis proyectos te resulta interesante, puedes dejar una estrella en su repositorio.
-</p>
-
-<p align="center">
-  <em>Un proyecto a la vez. Un aprendizaje a la vez. 🚀</em>
 </p>
