@@ -1,16 +1,15 @@
 # ¡Hola! Soy Juan David Vieda 👋
 
-\<p align="center">
-&#x20; \<em>Building, learning, and turning ideas into real projects.\</em>
-\</p>
+<p align="center">
+  <em>Building, learning, and turning ideas into real projects.</em>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=JDVB-bit&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=JDVB-bit\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \<a href="[https://github.com/JDVB-bit?tab=followers](https://github.com/JDVB-bit?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/JDVB-bit?label=Followers&style=flat&logo=github](https://img.shields.io/github/followers/JDVB-bit?label=Followers\&style=flat\&logo=github)" alt="GitHub Followers" />
-&#x20; \</a>
-\</p>
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JDVB-bit&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://github.com/JDVB-bit?tab=followers">
+    <img src="https://img.shields.io/github/followers/JDVB-bit?label=Followers&style=flat&logo=github" alt="GitHub Followers" />
+  </a>
+</p>
 ---
 
 ## 🧑‍💻 About me
