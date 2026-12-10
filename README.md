@@ -56,7 +56,6 @@ I'm passionate about learning how technology works, exploring new tools, and tra
     <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=postgres" height="50" alt="PostgreSQL" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=visualstudio" height="50" alt="Visual Studio" /> &nbsp;&nbsp;
-    <img src="https://skillicons.dev/icons?i=clion" height="50" alt="CLion" /> &nbsp;&nbsp;
 </p>
 
 ---
@@ -95,9 +94,9 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
 
 <br />
     <p align="left">
-        <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Snt8&show_icons=true&theme=gotham&include_all_commits=true" height="150" alt="GitHub Stats" />
+        <img src="https://github-readme-stats-one-bice.vercel.app/api?username=JDVB-bit&show_icons=true&theme=gotham&include_all_commits=true" height="150" alt="GitHub Stats" />
         &nbsp;&nbsp;
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Snt8&theme=gotham" height="150" alt="GitHub Streak" />
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=JDVB-bit&theme=gotham" height="150" alt="GitHub Streak" />
     </p>
 
 <br />
