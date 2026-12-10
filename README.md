@@ -11,9 +11,11 @@
   </a>
 </p>
 
+---
+
 ## 🧑‍💻 About me
 
-I'm 15 years old, actually I am a student at **ETITC (Escuela Tecnológica Instituto Técnico Central)** in Bogotá, Colombia 🇨🇴, interested in software development, programming, and technology.
+I'm a 15-year-old student at **ETITC (Escuela Tecnológica Instituto Técnico Central)** in Bogotá, Colombia 🇨🇴, interested in software development, programming, and technology.
 
 My goal is to continue my academic journey at **Universidad Nacional de Colombia (UNAL)** and pursue my dream of studying Software Engineering, Systems Engineering, or Computer Science.
 
@@ -34,6 +36,7 @@ I'm passionate about learning how technology works, exploring new tools, and tra
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,lua" alt="Programming Languages" />
 </p>
+
 ### Frameworks and Libraries
 
 <p align="left">
@@ -46,9 +49,11 @@ I'm passionate about learning how technology works, exploring new tools, and tra
   <img src="https://skillicons.dev/icons?i=supabase,postgres,git,github,vscode,robloxstudio" alt="Databases and Tools" />
 </p>
 
+---
+
 ## 🚀 Featured Projects
 
-### 🏆 ITC Deportes \~ Creator & Developer
+### 🏆 ITC Deportes ~ Creator & Developer
 
 > A web platform designed to manage and follow school sports competitions, bringing all tournament information together in one place.
 
@@ -75,10 +80,37 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
   </a>
 </p>
 
+### 🚴 Bike Strikers ~ Game Developer
+
+> A bicycle soccer game for Roblox inspired by the gameplay experience of Rocket League.
+
+**Key Features:**
+
+- Bicycle physics and movement systems.
+- Dynamic camera.
+- Custom arenas and stadiums.
+- Ball mechanics and gameplay systems.
+- Bicycle customization.
+- Multiplayer gameplay.
+
+**My Role:** Working on game architecture, gameplay systems, mechanics, and implementation using Roblox Studio.
+
+**Tech Stack:** `Luau` + `Roblox Studio`
+
+**Keywords:** Game Development, Game Physics, Multiplayer Systems, Roblox.
+
+<p>
+  <a href="https://github.com/Snt8/bike_strikers">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
+
+---
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JDVB-bit&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JDVB-bit&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="Juan David Vieda's GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JDVB-bit&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
@@ -87,31 +119,43 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
 </p>
 
 ## 🏆 GitHub Trophies
-<p>
+
+<p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=JDVB-bit&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </p>
+
+---
 
 ## 🎯 Currently
 
 - Improving and expanding ITC Deportes.
 - Working on the platform's future architecture and technology migration.
-- Developing a great game for Roblox.
+- Developing Bike Strikers for Roblox.
 - Learning more about software architecture and engineering best practices.
 - Exploring new frontend and backend technologies.
 - Improving my skills with Git, GitHub, and development tools.
 
+---
+
 ## 📫 Connect with me
+
 <p align="left">
   <a href="https://github.com/JDVB-bit">
     <img src="https://img.shields.io/badge/GitHub-JDVB--bit-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:juandavidvieda2020@gmail.com">
-    <img src="https://mg.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-#### Email: juandavidvieda2020@gmail.com
+**Email:** juandavidvieda2020@gmail.com
+
+---
 
 <p align="center">
   ⭐ If you find any of my projects interesting, feel free to leave a star on their repositories.
+</p>
+
+<p align="center">
+  <em>Building ideas, learning every day, and creating one project at a time. 🚀</em>
 </p>
