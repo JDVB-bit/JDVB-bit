@@ -84,21 +84,9 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JDVB-bit&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="Juan David Vieda's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JDVB-bit&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=JDVB-bit&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JDVB-bit&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</p>
-
----
 
 ## 🎯 Currently
 
