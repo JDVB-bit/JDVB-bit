@@ -32,21 +32,31 @@ I'm passionate about learning how technology works, exploring new tools, and tra
 ## 🛠️ My Stack
 
 ### Programming Languages
-
+<br />
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,lua" alt="Programming Languages" />
+    <img src="https://skillicons.dev/icons?i=cpp" height="50" alt="C++" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=python" height="50" alt="Python" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=js" height="50" alt="JavaScript" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=html" height="50" alt="Html" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=lua" height="50" alt=Lua" /> &nbsp;&nbsp;
 </p>
 
 ### Frameworks and Libraries
 
+<br />
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=streamlit,react,fastapi" alt="Frameworks and Libraries" />
+    <img src="https://skillicons.dev/icons?i=fastapi" height="50" alt="FastAPI" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=react" height="50" alt="React" /> &nbsp;&nbsp;
 </p>
 
 ### Databases and Tools
-
+<br />
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,git,github,vscode,robloxstudio" alt="Databases and Tools" />
+    <img src="https://skillicons.dev/icons?i=git" height="50" alt="Git" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=postgres" height="50" alt="PostgreSQL" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=visualstudio" height="50" alt="Visual Studio" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=clion" height="50" alt="CLion" /> &nbsp;&nbsp;
 </p>
 
 ---
@@ -83,23 +93,14 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JDVB-bit&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+<br />
+    <p align="left">
+        <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Snt8&show_icons=true&theme=gotham&include_all_commits=true" height="150" alt="GitHub Stats" />
+        &nbsp;&nbsp;
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Snt8&theme=gotham" height="150" alt="GitHub Streak" />
+    </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JDVB-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="Juan David Vieda's GitHub Stats" />
-</p>
-
-## 🎯 Currently
-
-- Improving and expanding ITC Deportes.
-- Working on the platform's future architecture and technology migration.
-- Developing Bike Strikers for Roblox.
-- Learning more about software architecture and engineering best practices.
-- Exploring new frontend and backend technologies.
-- Improving my skills with Git, GitHub, and development tools.
-
+<br />
 ---
 
 ## 📫 Connect with me
