@@ -80,32 +80,6 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
   </a>
 </p>
 
-### 🚴 Bike Strikers ~ Game Developer
-
-> A bicycle soccer game for Roblox inspired by the gameplay experience of Rocket League.
-
-**Key Features:**
-
-- Bicycle physics and movement systems.
-- Dynamic camera.
-- Custom arenas and stadiums.
-- Ball mechanics and gameplay systems.
-- Bicycle customization.
-- Multiplayer gameplay.
-
-**My Role:** Working on game architecture, gameplay systems, mechanics, and implementation using Roblox Studio.
-
-**Tech Stack:** `Luau` + `Roblox Studio`
-
-**Keywords:** Game Development, Game Physics, Multiplayer Systems, Roblox.
-
-<p>
-  <a href="https://github.com/Snt8/bike_strikers">
-    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
-  </a>
-</p>
-
----
 
 ## 📊 GitHub Analytics
 
@@ -154,8 +128,4 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
 
 <p align="center">
   ⭐ If you find any of my projects interesting, feel free to leave a star on their repositories.
-</p>
-
-<p align="center">
-  <em>Building ideas, learning every day, and creating one project at a time. 🚀</em>
 </p>
