@@ -55,7 +55,7 @@ I'm passionate about learning how technology works, exploring new tools, and tra
     <img src="https://skillicons.dev/icons?i=git" height="50" alt="Git" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub" /> &nbsp;&nbsp;
     <img src="https://skillicons.dev/icons?i=postgres" height="50" alt="PostgreSQL" /> &nbsp;&nbsp;
-    <img src="https://skillicons.dev/icons?i=visualstudio" height="50" alt="Visual Studio" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=vscode" height="50" alt="VS Code" /> &nbsp;&nbsp;
 </p>
 
 ---
