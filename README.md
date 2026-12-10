@@ -100,7 +100,6 @@ ITC Deportes aims to improve the way school sports competitions are organized, m
     </p>
 
 <br />
----
 
 ## 📫 Connect with me
 
